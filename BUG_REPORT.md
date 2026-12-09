@@ -5,7 +5,7 @@
 
 ### Steps to reproduce
 
-1. Clone https://github.com/REPLACE_OWNER/playwright-nested-teardown-repro
+1. Clone https://github.com/Felix-Raj/playwright-nested-teardown-repro
 2. `npm install`
 3. Run the nested chain:
 
