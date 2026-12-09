@@ -1,0 +1,13 @@
+{
+  "name": "playwright-nested-teardown-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repro: nested Playwright teardown projects deadlock and never run",
+  "scripts": {
+    "test:nested": "NESTED=1 npx playwright test",
+    "test:flat": "NESTED=0 npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2"
+  }
+}
