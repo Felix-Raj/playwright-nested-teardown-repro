@@ -8,6 +8,6 @@
     "test:flat": "NESTED=0 npx playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.58.2"
+    "@playwright/test": "^1.65.2"
   }
 }

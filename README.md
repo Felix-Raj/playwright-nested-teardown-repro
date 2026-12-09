@@ -1,12 +1,13 @@
 # Nested Playwright teardown deadlock repro
 
-Hypothesis: chaining `teardown` on teardown projects (`A → B → C`) makes Playwright’s phase scheduler deadlock, so cleanup tests show as **did not run**.
+Chaining `teardown` on teardown projects (`A → B → C`) makes Playwright’s phase scheduler deadlock, so cleanup tests show as **did not run**.
+
+See [BUG_REPORT.md](./BUG_REPORT.md) for the full issue text.
 
 ## Runs
 
 ```bash
 npm install
-npx playwright install chromium   # not required for these file-only tests
 
 # Nested chain (expected: teardowns did not run)
 npm run test:nested
@@ -17,4 +18,4 @@ npm run test:flat
 cat run-log.txt
 ```
 
-Same Playwright version as Broadway CI: **1.58.2**.
+Reproduced on Playwright **1.58.2** and **1.65.2**.
